@@ -1,0 +1,742 @@
+:root{
+    --gray-color: rgba(126, 124, 124, 0.2);
+    --border-color: rgba(134, 132, 132, 0.5);
+    --bg-color:linear-gradient(0deg, rgba(0, 0, 0, 0.20) 7%, rgba(0, 0, 0, 0.20) 100%), rgba(255, 255, 255, 0.10);
+    --blue-color: rgba(30, 90, 255, 0.859);
+    --cream-white: rgb(235, 235, 235);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: roboto;
+}
+.container{
+    margin-left: 10px;
+    margin-top: -10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/*body {
+background-image: url('/proyecto SIAD/riesgos/img/1.webp');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}*/
+
+
+.main{
+    width: 100%;
+    height: 100vh;
+    backdrop-filter: blur(3px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.wrapper{
+    width: 100%;
+    height: 90%;
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 20rem auto 20rem;
+}
+/* menu */
+/* .menu{
+   width: 40%;
+   height: 10rem;
+   background-color: yellow; 
+   transform: translateY(-6rem);
+} */
+/* left */
+.left{
+    height: 80%;
+    display: grid;
+    grid-template-rows: 58% auto;
+    gap: 1rem;
+}
+.left-top{
+    height: 100%;
+    border: 1px solid var(--border-color);
+    border-radius: 30px;
+    background: var(--bg-color);
+    padding: 1.4rem 1rem ;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    backdrop-filter: blur(10px);
+}
+.fb{
+    justify-content: space-between;
+}
+.fb span{
+    background-color: var(--gray-color);
+    border-radius: 50%;
+    padding: 3px;
+}
+.logo{
+    display: flex;
+    gap: .7rem;
+    color: var(--cream-white);
+    align-items: center;
+    cursor: pointer;
+}
+.logo p{
+    transition: all .3s linear;
+}
+.logo:hover p{
+    font-weight: 600;
+    transform: translateX(-4px);
+}
+.drop-down{
+    background-color: var(--gray-color);
+    border-radius: 50%;
+}
+
+.left-bottom{
+    max-height: 100%;
+    border: 1px solid var(--border-color);
+    border-radius: 30px;
+    background: var(--bg-color);
+    padding: 1.4rem 1rem ;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    color: var(--cream-white);
+    backdrop-filter: blur(10px);
+}
+.left-bottom h2{
+color: rgba(86, 81, 81, 0.436);
+}
+.card1{
+    background-color: var(--gray-color);
+    width: 100%;
+    display: flex;
+    padding: 8px 10px;
+    border-radius: 10px;
+    gap: 5px;
+}
+.game-bg1{
+    width: 23%;
+    height: 100%;
+    background-image: url('/proyecto SIAD/riesgos/img/libro1.webp');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+}
+.game-bg2{
+   width: 23%;
+    height: 100%;
+    background-image: url('/proyecto SIAD/riesgos/img/libro2.webp');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px; 
+}
+
+
+.flex{
+    display: flex;
+}
+.game-text{
+    flex-direction: column;
+    gap: 1rem;
+}
+.info{
+    font-size: 12px;
+    gap: 10px;
+    align-items: end;
+}
+.info span:last-of-type{
+    font-size: 12px;
+}
+.items-sep{
+    justify-content: space-between;
+}
+.para-btn{
+    padding: 0px 13px;
+    border-radius: 30px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    background-color: var(--blue-color);
+}
+.gm-details h4{
+    font-size: 15px;
+}
+.gm-details p{
+    font-size: 11px;
+}
+
+/* center section */
+.center{
+    z-index: 5;
+    display: grid;
+    grid-template-rows: 9rem auto 3rem;
+    gap: 1rem;
+}
+.story{
+    display: grid;
+    grid-template-columns: 6.5rem auto;
+    gap: 1rem;
+}
+.my-profile{
+    background-image: url('/proyecto SIAD/riesgos/img/historia6.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+    
+}
+.small-shape{
+    width: 100%;
+    height: 0%;
+    background-color: rgb(51, 51, 51);
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.small-shape span{
+    background-color: var(--blue-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    transform: translateY(-20px);
+    color: white;
+}
+.friends-story{
+    max-width: 100%;
+    display: flex;
+    overflow: scroll;
+    gap: 1rem;
+}
+
+
+
+.friends-story .story-cards{
+    width: 10rem;
+    height: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+    background-image: url('/proyecto SIAD/riesgos/img/historia1.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+.story-cards1{
+    width: 10rem;
+    height: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+    background-image: url('/proyecto SIAD/riesgos/img/historia2.webp');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+  
+}
+
+.story-cards2{
+    width: 10rem;
+    height: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+    background-image: url('/proyecto SIAD/riesgos/img/historia3.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+.story-cards3{
+    width: 10rem;
+    height: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+    background-image: url('/proyecto SIAD/riesgos/img/historia4.webp');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+   
+}
+.story-cards4{
+    width: 10rem;
+    height: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+    background-image: url('/proyecto SIAD/riesgos/img/historia5.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+.story-cards5{
+    width: 10rem;
+    height: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+    background-image: url('/proyecto SIAD/riesgos/img/historia13.png');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+   
+}
+.story-cards6{
+    width: 10rem;
+    height: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+    background-image: url('/proyecto SIAD/riesgos/img/historia14.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+   
+}
+
+
+
+/* Estilo del riel de la barra de desplazamiento horizontal */
+
+
+.friends-story::-webkit-scrollbar{
+    width: 6px; /* Ancho de la barra de desplazamiento horizontal */
+    height: 10px;
+}
+
+/* Estilo del indicador de posición de la barra de desplazamiento horizontal */
+.friends-story::-webkit-scrollbar-thumb {
+    background-color: rgba(66, 66, 67, 0.312); /* Cambia el color del indicador horizontal */
+    border-radius: 5px; /* Cambia el radio de borde del indicador horizontal */
+}
+
+/* Estilo del riel de la barra de desplazamiento al pasar el mouse */
+.friends-story::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(128, 128, 128, 0.114); /* Cambia el color del indicador al pasar el mouse */
+}
+
+
+.sub{
+    background-color: rgba(30, 30, 30, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    scale: 0;
+    transition: scale .4s ease;
+    border-radius: 20px;
+    color: white;
+}
+.sub h2{
+    font-size: .9rem;
+  
+}
+.sub p{
+    font-size: .6rem;
+}
+.story-cards:hover .sub,.story-cards1:hover .sub,.story-cards2:hover .sub,.story-cards3:hover .sub,.story-cards4:hover .sub,.story-cards5:hover .sub{
+    scale: 1;
+    border-radius: 0;
+}
+
+.posts{
+    background: var(--bg-color);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    padding: 1.4rem 1rem ;
+    width: 775px;
+    margin-left: 30px;
+}
+.friends-post{
+    width: 100%;
+    min-height: 3rem;
+    background-color: var(--gray-color);
+    border-radius: 20px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+}
+.overflow-container{
+    width: 100%;
+    max-height: 45rem; 
+    padding: .4rem .5rem;
+    overflow: auto;
+    border-radius: 5px;
+ }
+
+ .overflow-container::-webkit-scrollbar {
+    width: 11px; /* Ancho personalizado de la barra de desplazamiento */
+}
+
+.overflow-container::-webkit-scrollbar-thumb {
+    background-color: #333; /* Color del botón de arrastre */
+    border-radius: 5px; /* Borde redondeado del botón de arrastre */
+}
+
+.overflow-container::-webkit-scrollbar-thumb:hover {
+    background-color: #191819b8; /* Cambiar el color del botón de arrastre al pasar el mouse */
+}
+
+/* Personaliza las barras de desplazamiento en Firefox */
+.overflow-container {
+    scrollbar-width: thin; /* Ancho de la barra de desplazamiento en Firefox (puede ser "auto", "thin", o "none") */
+}
+
+.overflow-container::-webkit-scrollbar-track {
+    background-color: #cdc3c3; /* Color de fondo de la barra de desplazamiento en WebKit */
+}
+
+
+.user-about{
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.user-active{
+    display: flex;
+    gap: 1rem;
+    color: white;
+}
+.user-active p{
+    font-weight: 200;
+    font-size: 10px;
+}
+.user-active img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.user-post{
+    width: 100%;
+    color: whitesmoke;
+    padding-top: 1rem;
+    padding-inline: .6rem;
+}
+.user-post img{
+    border-radius: 20px;
+    width: 100%;
+    max-height: 20rem;
+    object-fit: cover;
+    margin-top: .5rem;
+}
+.likes-comment{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+    color: rgb(185, 181, 181);
+}
+.items-center{
+    align-items: center;
+    gap: 1rem;
+}
+.likes{
+    display: flex;
+    align-items: center;
+}
+.likes span:first-of-type{
+    background-color: var(--blue-color);
+    border-radius: 50%;
+    padding: 5px;
+    font-size: 14px;
+    color: white;
+    cursor: pointer;
+    transition: all .3s linear;
+}
+.likes span:last-of-type{
+    background-color: rgb(210, 56, 56);
+    border-radius: 50%;
+    padding: 5px;
+    font-size: 14px;
+    color: white;
+    cursor: pointer;
+    z-index: 2;
+    transform: translateX(-8px);
+    transition: all .3s linear;
+}
+.likes span:last-of-type:hover{
+    scale: 1.4;
+}
+.likes span:first-of-type:hover{
+    scale: 1.4;
+}
+.others{
+    transform: translateX(-18px);
+    font-size: 15px;
+}
+/* comment of like and share section */
+.comment-icons{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1.5rem;
+    color: white;
+}
+.comment-icons div{
+    cursor: pointer;
+    transition: all .3s linear;
+}
+.comment-icons div:first-of-type{
+    background-color: var(--blue-color);
+    padding: .4rem 3rem;
+    border-radius: 30px;
+}
+.menu{
+    display: flex;
+    justify-content: center;
+}
+.menu .menu-icons{
+    width: 250px;
+    height: 100%;
+    padding: 8px;
+    display: flex;
+   border: 1px solid var(--border-color);
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    background-color: #5e5a5aeb;
+    border: var(--border-color);
+    color: #cdc3c3;
+}
+.menu-icons span{
+    cursor: pointer;
+    transition: transform .3s linear;
+}
+.menu-icons span:hover{
+    transform: translateY(-3px);
+}
+.menu-icons span:first-of-type{
+    background-color: var(--blue-color);
+    padding: 8px;
+    border-radius: 50%;
+}
+
+
+.right{
+    height: 980px;
+    width: 335px;
+    border: 1px solid var(--border-color);
+    border-radius: 30px;
+    background: var(--bg-color);
+     padding: 1.4rem 1rem ;
+     backdrop-filter: blur(10px);
+}
+.user{
+    display: flex;
+    width: 100%;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+.user img{
+    width: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.user-icon{
+    padding: 5px;
+    background-color: var(--gray-color);
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+}
+.right-second{
+    background-color: var(--gray-color);
+    margin-top: 20px;
+    border-radius: 10px;
+    padding: 10px;
+     color: var(--cream-white);
+}
+.figma{
+    background-image: url('/proyecto SIAD/riesgos/img/figma.png');
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.card-flex{
+    justify-content: space-between;
+    align-items: center;
+}
+.right-second h5{
+    margin-bottom: 10px;
+}
+.individual{
+    gap: 6px;
+    width: 100%;
+}
+.individual p{
+    font-size: 12px;
+}
+
+.right-third{
+    margin-top: 10px;
+    padding: 10px;
+    background-color: var(--gray-color);
+    border-radius: 10px;
+    color: white;
+    position: relative;
+}
+.birthday-img{
+    width: 100%;
+    height: 80px;
+    border-radius: 10px;
+    margin: 7px 0;
+    background-image: url('/proyecto SIAD/riesgos/img/birthday.avif');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.peoples p{
+    font-size: 12px;
+}
+.birthday-people img{
+    width: 30px;
+    position: absolute;
+    cursor: pointer;
+    height: 30px;
+    border-radius: 50%;
+    border: 2px solid white;
+    transition: scale .3s ease;
+}
+.birthday-people img:hover{
+    scale: 1.5;
+}
+.birthday-people img:first-of-type{
+    right: 10px;
+    z-index: 4;
+}
+.birthday-people img:nth-of-type(2){
+    right: 25px;
+    z-index: 3;
+}
+.birthday-people img:nth-of-type(3){
+    right: 40px;
+    z-index: 2;
+}
+.birthday-people img:nth-of-type(4){
+    right: 55px;
+    z-index: 1;
+}
+.right-fourth{
+    color: var(--cream-white);
+    margin-top: 15px;
+    overflow-y: auto;
+    scrollbar-width: none; /* Ancho de la barra de desplazamiento en Firefox (puede ser "auto", "thin", o "none") */
+}
+
+.right-fourth::-webkit-scrollbar {
+    width: 10px; /* Ancho personalizado de la barra de desplazamiento */
+}
+
+.right-fourth::-webkit-scrollbar-thumb {
+    background-color: #121111; /* Color del botón de arrastre */
+    border-radius: 5px; /* Borde redondeado del botón de arrastre */
+}
+
+.right-fourth::-webkit-scrollbar-thumb:hover {
+    background-color: #121010; /* Cambiar el color del botón de arrastre al pasar el mouse */
+}
+
+.right-fourth::-webkit-scrollbar-track {
+    background-color: #eee; /* Color de fondo de la barra de desplazamiento en WebKit */
+}
+.contacts{
+    justify-content: space-between;
+    align-items: center;
+}
+.contacts h3{
+    color: rgba(55, 56, 57, 0.775);
+}
+
+.contact-container{
+    height: 400px;
+    margin-top: 10px;
+}
+.contacts div span{
+    font-size: 18px;
+    cursor: pointer;
+    transition: scale .3s ease;
+}
+.contacts div span:hover{
+    scale: 1.3;
+}
+.contacts div{
+    gap: 15px;
+}
+.contact-info{
+    display: flex;
+    margin-top: 10px;
+    position: relative;
+    gap: .7rem;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 500;
+    padding-left: 10px;
+}
+.contact-info::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 33px;
+    width: 10px;
+    height: 10px;
+    background-color: green;
+    border-radius: 50%;
+    border: 1px solid white;
+}
+.contact-info img{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    transition: scale .3s ease;
+}
+.contact-info img:hover{
+    scale: 1.2;
+}
+
+
+
+@media (max-width: 768px) {
+    .wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    /* Estilos específicos para pantallas más pequeñas (ancho máximo de 768px) */
+    .main {
+        padding: 20px;
+    }
+
+    .wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .left {
+        grid-template-columns: 1fr;
+    }
+
+    .center {
+        grid-template-columns: 1fr;
+    }
+
+    .right {
+        grid-template-columns: 1fr;
+    }
+
+    .left-bottom {
+        max-height: none;
+        margin-bottom: 20px;
+    }
+}
+
+/* Agrega más media queries según sea necesario */

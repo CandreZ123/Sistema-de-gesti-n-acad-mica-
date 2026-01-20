@@ -1,0 +1,13 @@
+Array
+(
+    [archivo] => Array
+        (
+            [name] => Geo.png
+            [full_path] => Geo.png
+            [type] => image/png
+            [tmp_name] => C:\xampp\tmp\phpE2B3.tmp
+            [error] => 0
+            [size] => 1597051
+        )
+
+)

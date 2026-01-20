@@ -1,0 +1,455 @@
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 20
+    [descripcion] => Estudiar
+    [codigo] => 9
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => 141167017251.pdf
+            [full_path] => 141167017251.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\php164D.tmp
+            [error] => 0
+            [size] => 121750
+        )
+
+)
+
+Error: Unknown column 'idGrupo' in 'field list'
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 20
+    [descripcion] => Estudiar
+    [codigo] => 10
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Citacion Pruebas PRO.pdf
+            [full_path] => Citacion Pruebas PRO.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\php8ED0.tmp
+            [error] => 0
+            [size] => 39463
+        )
+
+)
+
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 20
+    [descripcion] => Estudiar
+    [codigo] => 10
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Citacion Pruebas PRO.pdf
+            [full_path] => Citacion Pruebas PRO.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\phpB257.tmp
+            [error] => 0
+            [size] => 39463
+        )
+
+)
+
+Error: Duplicate entry '10' for key 'PRIMARY'
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 26
+    [descripcion] => rkjfkfkkff
+    [codigo] => 15
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Actividad Inteligencia Artificial.pdf
+            [full_path] => Actividad Inteligencia Artificial.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\php4E37.tmp
+            [error] => 0
+            [size] => 182271
+        )
+
+)
+
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 20
+    [descripcion] => Estudiar
+    [codigo] => 76
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Citacion Pruebas PRO.pdf
+            [full_path] => Citacion Pruebas PRO.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\php5882.tmp
+            [error] => 0
+            [size] => 39463
+        )
+
+)
+
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 20
+    [descripcion] => Estudiar
+    [codigo] => 76
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Citacion Pruebas PRO.pdf
+            [full_path] => Citacion Pruebas PRO.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\phpC8F0.tmp
+            [error] => 0
+            [size] => 39463
+        )
+
+)
+
+Error: Duplicate entry '76' for key 'PRIMARY'
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 20
+    [descripcion] => Estudiar
+    [codigo] => 100
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Camilo Andrés Carreño Durán Carta de renuncia.docx
+            [full_path] => Camilo Andrés Carreño Durán Carta de renuncia.docx
+            [type] => application/vnd.openxmlformats-officedocument.wordprocessingml.document
+            [tmp_name] => C:\xampp\tmp\phpB0DC.tmp
+            [error] => 0
+            [size] => 72179
+        )
+
+)
+
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 20
+    [descripcion] => Estudiar
+    [codigo] => 100
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Camilo Andrés Carreño Durán Carta de renuncia.docx
+            [full_path] => Camilo Andrés Carreño Durán Carta de renuncia.docx
+            [type] => application/vnd.openxmlformats-officedocument.wordprocessingml.document
+            [tmp_name] => C:\xampp\tmp\php1D3E.tmp
+            [error] => 0
+            [size] => 72179
+        )
+
+)
+
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 20
+    [descripcion] => Estudiar
+    [codigo] => 100
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Camilo Andrés Carreño Durán Carta de renuncia.docx
+            [full_path] => Camilo Andrés Carreño Durán Carta de renuncia.docx
+            [type] => application/vnd.openxmlformats-officedocument.wordprocessingml.document
+            [tmp_name] => C:\xampp\tmp\php2E17.tmp
+            [error] => 0
+            [size] => 72179
+        )
+
+)
+
+Error: Duplicate entry '100' for key 'PRIMARY'
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 20
+    [descripcion] => rkjfkfkkff
+    [codigo] => 16
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Citacion Pruebas PRO.pdf
+            [full_path] => Citacion Pruebas PRO.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\php80C1.tmp
+            [error] => 0
+            [size] => 39463
+        )
+
+)
+
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 20
+    [descripcion] => rkjfkfkkff
+    [codigo] => 16
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Citacion Pruebas PRO.pdf
+            [full_path] => Citacion Pruebas PRO.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\phpA5DE.tmp
+            [error] => 0
+            [size] => 39463
+        )
+
+)
+
+Error: Duplicate entry '16' for key 'PRIMARY'
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 24
+    [descripcion] => Estudiar
+    [codigo] => 6
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Comprobante de pago proyecto grado.pdf
+            [full_path] => Comprobante de pago proyecto grado.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\php5A1E.tmp
+            [error] => 0
+            [size] => 121883
+        )
+
+)
+
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 18
+    [descripcion] => Estudiar
+    [codigo] => 12
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Cuenta de cobro.pdf
+            [full_path] => Cuenta de cobro.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\phpCB3A.tmp
+            [error] => 0
+            [size] => 73590
+        )
+
+)
+
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 26
+    [descripcion] => Leer 
+    [codigo] => 15
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Cuenta de cobro.pdf
+            [full_path] => Cuenta de cobro.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\php7043.tmp
+            [error] => 0
+            [size] => 73590
+        )
+
+)
+
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 20
+    [descripcion] => Leer 
+    [codigo] => 18
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Camilo Andrés Carreño Durán Carta de renuncia.docx
+            [full_path] => Camilo Andrés Carreño Durán Carta de renuncia.docx
+            [type] => application/vnd.openxmlformats-officedocument.wordprocessingml.document
+            [tmp_name] => C:\xampp\tmp\phpB9DA.tmp
+            [error] => 0
+            [size] => 72179
+        )
+
+)
+
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 26
+    [descripcion] => Estudiar
+    [codigo] => 12
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Citacion Pruebas PRO.pdf
+            [full_path] => Citacion Pruebas PRO.pdf
+            [type] => application/pdf
+            [tmp_name] => C:\xampp\tmp\phpCC20.tmp
+            [error] => 0
+            [size] => 39463
+        )
+
+)
+
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 20
+    [descripcion] => Estudiar
+    [codigo] => 15
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => Cuenta de cobro.docx
+            [full_path] => Cuenta de cobro.docx
+            [type] => application/vnd.openxmlformats-officedocument.wordprocessingml.document
+            [tmp_name] => C:\xampp\tmp\phpAC97.tmp
+            [error] => 0
+            [size] => 47624
+        )
+
+)
+
+Script iniciado
+Conexión incluida
+Sesión iniciada
+Datos POST: Array
+(
+    [idGrupo] => 18
+    [descripcion] => Estudiar 
+    [codigo] => 36
+    [subir] => Registrar
+)
+
+Datos FILES: Array
+(
+    [archivo] => Array
+        (
+            [name] => FORMATOS DE MARCO TEORICO.docx
+            [full_path] => FORMATOS DE MARCO TEORICO.docx
+            [type] => application/vnd.openxmlformats-officedocument.wordprocessingml.document
+            [tmp_name] => C:\xampp\tmp\phpC668.tmp
+            [error] => 0
+            [size] => 30003
+        )
+
+)
+

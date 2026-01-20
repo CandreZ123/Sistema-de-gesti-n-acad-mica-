@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>ITST Riesgos Digitales</title>
+      <link rel="icon" href="img/1.png">	
+		<!-- Latest compiled and minified CSS -->
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.0/css/bootstrap.min.css">
+		<!-- Font Awesome -->
+		<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
+		<!-- Fuente Open Sans y Ubuntu -->
+		<link href="https://fonts.googleapis.com/css?family=Open+Sans:300|Ubuntu" rel="stylesheet">
+		<!-- bootstrap datepicker -->
+		<link rel="stylesheet" href="css/plugins/bootstrap-datepicker.standalone.min.css">
+		<!-- jdSlider -->
+		<link rel="stylesheet" href="css/plugins/jquery.jdSlider.css">
+		<!-- Pano -->
+		<link rel="stylesheet" href="css/plugins/jquery.pano.css">
+		<!-- fullCalendar -->
+		<link rel="stylesheet" href="css/plugins/fullcalendar.min.css">
+		<!-- Hoja de estilo personalizada -->
+		<link rel="stylesheet" href="css/style.css">
+		<link rel="stylesheet" href="css/tic.css">
+		<!-- VÍNCULOS JS -->
+		<!-- jQuery library -->
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+		<!-- Popper JS -->
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.0/umd/popper.min.js"></script>
+		<!-- Latest compiled JavaScript -->
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.0/js/bootstrap.min.js"></script>
+		<!-- bootstrap datepicker -->
+		<!-- https://bootstrap-datepicker.readthedocs.io/en/latest/ -->
+		<script src="js/plugins/bootstrap-datepicker.min.js"></script>
+		<!-- https://easings.net/es# -->
+		<script src="js/plugins/jquery.easing.js"></script>
+		<!-- https://markgoodyear.com/labs/scrollup/ -->
+		<script src="js/plugins/scrollUP.js"></script>
+		<!-- jdSlider -->
+		<!-- https://www.jqueryscript.net/slider/Carousel-Slideshow-jdSlider.html -->
+		<script src="js/plugins/jquery.jdSlider-latest.js"></script>
+		<!-- Pano -->
+		<!-- https://www.jqueryscript.net/other/360-Degree-Panoramic-Image-Viewer-with-jQuery-Pano.html -->
+		<script src="js/plugins/jquery.pano.js"></script>
+		<!-- fullCalendar -->
+		<!-- https://momentjs.com/ -->
+		<script src="js/plugins/moment.js"></script>
+		<!-- https://fullcalendar.io/docs/background-events-demo -->	
+		<script src="js/plugins/fullcalendar.min.js"></script>
+	</head>
+	
+<body>
+ 
+<section class="card">
+  <div class="card-body">
+	
+	  
+    <div class="bannerInterior container-fluid bg-white p-0 d-none d-lg-block">
+		<a href="/proyecto SIAD/index.php">
+			<img src="/proyecto SIAD/imagenes/Logo_ITST.png" alt="Facebook Logo" style="width: 90px;" />
+	
+		  </a>
+		  <br><br>
+			<figure>
+				<img src="img/tipo4.jpg" class="img-fluid" width="100%">
+			</figure>
+		</div>
+		
+		<div class="infoHabitacion container-fluid bg-white p-0 pb-5">
+			<div class="container">
+				<div class="row">
+					
+									
+					<div class="col-12 col-lg-8 colIzqHabitaciones p-0">
+											
+						<div class="pt-4 cabeceraHabitacion">
+							<a href="/proyecto SIAD/riesgos/riesgos.php" class="float-left lead text-white pt-1 px-3">
+								<h5><i class="fas fa-chevron-left"></i> Regresar</h5>
+							</a>
+							
+							<div class="clearfix"></div>
+							<ul class="nav nav-justified mt-lg-4">	
+								<li class="nav-item">
+									<a class="nav-link text-white active" href="/proyecto SIAD/riesgos/ciber.html">
+										<i class="fas fa-chevron-right"></i> Ciber
+									</a>
+								</li>
+								<li class="nav-item">
+									
+								</li>
+								<li class="nav-item">
+									
+								</li>
+								<li class="nav-item">
+									
+								</li>
+								<li class="nav-item">
+									
+								</li>
+							</ul>
+						</div>
+						
+						<!-- SLIDE  -->
+						<section class="jd-slider mb-3 my-lg-3 slideHabitaciones" id="video">
+							<div class="slide-inner">
+								<ul class="slide-area">
+									<li>	
+										<img src="img/tipo3.jpg" class="img-fluid">
+									</li>
+									<li>	
+										<img src="img/tipo2.jpg" class="img-fluid">
+									</li>
+									<li>	
+										<img src="img/tipo1.jpg" class="img-fluid">
+									</li>							
+								</ul>
+							</div>
+								<a class="prev d-none d-lg-block" href="#">
+									<i class="fas fa-angle-left fa-2x"></i>
+								</a>
+								<a class="next d-none d-lg-block" href="#">
+									<i class="fas fa-angle-right fa-2x"></i>
+								</a>
+								<div class="controller d-block d-lg-none">
+
+									<div class="indicate-area"></div>
+								</div>
+						</section>
+						<!-- VIDEO  -->
+						<section class="mb-3 my-lg-3 videoHabitaciones d-none">
+							<iframe width="100%" height="380" src="https://www.youtube.com/embed/xcTGct-mOcI?si=FGkt0E5ffrBHi-ho" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+						</section>
+						<!-- 360 GRADOS -->
+						<section class="mb-3 my-lg-3 360Habitaciones d-none">
+							<div id="myPano" class="pano">
+								
+							</div>		
+						</section>
+						
+						<div class="descripcionHabitacion px-3">
+							<h1 class="colorTitulos float-left">Ciberacoso</h1>
+							<div class="float-right pt-2">
+								
+								<button type="button" class="btn btn-default" vista="video"><i class="fab fa-youtube"></i> Video</button>
+								
+							</div>
+							<div class="clearfix mb-4"></div>	
+							<p> La gran variedad de herramientas utilizadas en este campo hace que ya no estemos hablando exclusivamente de
+							aplicaciones de mensajería, sino de juegos online, diferentes redes sociales y textos e imágenes que pueden ser
+							publicados en diferentes espacios web con el objetivo de denigrar a la víctima.
+							</p>	
+							<p >1. La gran diferencia con el acoso es una cuestión de espacio y de tiempo. El ciberacosador tiene la posibilidad de
+								continuar con sus acciones en todo momento, no solamente en el encuentro físico con la víctima. Puede, además,
+								abrir nuevos espacios donde seguir con sus acciones, lo que crea en la víctima la necesidad de estar continuamente
+								pendiente del lugar donde aparecerá el siguiente texto o imagen.
+							</p>
+							
+							<p>2. Si nos fijamos, esto implica dos cuestiones: el acoso nunca da tregua a la víctima, ya que se puede producir en
+								cualquier momento y en cualquier lugar; además, cada acción perdura en el tiempo debido a que las personas que lo
+								vean pueden hacerlo también en cualquier momento, aumentando la duración de la acción realizada.</p>
+							<p>3. Por otro lado, nos encontramos el problema de la difusión. Cualquier persona que observe el texto o la imagen denigrante
+									puede replicar el mensaje de una forma prácticamente automática. Esta cuestión hace que la presión social sea
+									enorme, ya que no estamos hablando de una difusión en un entorno cercano, sino de una repercusión global.</p>
+							<p>4. La difusión es muy rápida, puesto que cualquier escrito, imagen o vídeo, puede ser replicado por otras personas.</p>
+							<p>5. En el transcurso de un caso de ciberacoso la víctima sufre un deterioro de su autoestima, pues toda la imagen social
+									construida sobre Internet puede derrumbarse, lo que le provoca un fuerte estrés emocional. Asimismo, todo este proceso
+									puede conllevar un fuerte rechazo social que, a su vez, se convierte en parte del mecanismo del ciberacoso.</p>
+							<p>6. Un factor diferenciador entre el acoso y el ciberacoso está relacionado con el papel del ciberacosador. No siempre su
+								actuación tiene que ser prolongada y repetida en el tiempo, esto se debe a la propia naturaleza del medio donde la realiza. .</p>
+							<p>7. Evite aceptar personas que no conoce en sus redes sociales, así tengan muchos amigos en común.</p>
+							<p>8. Si un estudiante sube una imagen humillante de otro estudiante a la web, es posible que no realice más acciones, pero
+								esa imagen sigue estando online y el resto de las personas pueden seguir accediendo a la misma. Esta situación implica
+								que no siempre exista una voluntad clara de prolongar un caso de acoso, pero el medio hace que la víctima lo viva de una
+								forma constante. Su sufrimiento es continuo aunque no lo sean las acciones realizadas por el agresor</p>
+							<div class="container">
+								<div class="row py-2" style="background:#111111">
+									<div class="col-6 col-md-3 input-group pr-1">
+										
+										<div class="input-group-append">
+											
+										</div>
+									</div>
+									<div class="col-6 col-md-3 input-group pl-1">
+										
+										<div class="input-group-append">
+											
+										</div>
+									</div>
+									<div class="col-12 col-md-6 mt-2 mt-lg-0 input-group">
+										
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					
+					<div class="col-12 col-lg-4 colDerHabitaciones">
+						
+						
+						<div class="habitaciones">
+							<div class="container">
+								<div class="row">
+									<div class="col-12 pb-3 px-0 px-lg-3">
+										<h4>Roles en el ciberacoso</h4>
+										<a href="#">
+											<figure class="text-center">
+												<img src="img/tipo5.jpg" class="img-fluid" width="100%">
+												<p class="small py-4 mb-0">La importancia de los espectadores.
+													Los espectadores tienen un papel clave en el desarrollo de cualquiera de los casos. Estos espectadores pueden
+													alentar el papel del acosador o pueden ser sujetos pasivos que no se implican en la acción y, por tanto, consienten
+													la agresión. También podemos encontrarnos con personas que defiendan de forma clara a la víctima, ayudándole
+													a salir de la situación en la que se encuentra.</p>
+											</figure>
+										</a>
+									</div>
+									<div class="col-12 pb-3 px-0 px-lg-3">
+										<a href="#">
+											<figure class="text-center">
+												<img src="img/tipo6.jpg" class="img-fluid" width="100%">
+												<p class="small py-4 mb-0">Empoderar a las personas silenciosas.
+													El silencio, ante un caso de ciberacoso, consiente el comportamiento del acosador. Necesitamos
+													empoderar a esas personas silenciosas para conseguir que el acosador se encuentre con voces discordantes
+													que corten de raíz el desarrollo de su acción. De la misma forma, también es esencial que hagamos
+													comprender a nuestros estudiantes la trascendencia que ese tipo de acciones tienen en la red. Para muchos
+													de ellos se pueden tratar de simples bromas.</p>
+											</figure>
+										</a>
+									</div>
+									<div class="col-12 pb-3 px-0 px-lg-3">
+										<a href="#">
+											<figure class="text-center">
+												<img src="img/tipo7.jpg" class="img-fluid" width="100%">
+												<p class="small py-4 mb-0"> Centros educativos y ciberacoso.
+													A pesar de la dificultad que representa para los docentes actuar en un caso de ciberacoso, sí podemos detectar
+													determinados comportamientos y darle pistas a las familias. También es importante que trabajemos, sea desde
+													nuestra aula o desde el centro educativo, la prevención del ciberacoso.</p>
+											</figure>
+										</a>
+									</div>
+									<div class="col-12 pb-3 px-0 px-lg-3">
+										<a href="#">
+											<figure class="text-center">
+												<img src="img/tipo8.jpg" class="img-fluid" width="100%">
+												<p class="small py-4 mb-0"> Dentro de los planes de convivencia de los centros docentes es imprescindible tener planificada una serie de
+													medidas preventivas e informativas, tanto con los estudiantes como con las familias. Es importante también
+													que, dependiendo del centro y del uso de la tecnología que se realice en el mismo, se establezcan protocolos de
+													actuación precisos ante los problemas que se puedan producir en el mismo.</p>
+											</figure>
+										</a>
+									</div>
+									
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+	
+		<div class="recorridoPueblo container-fluid bg-white pb-5" id="documental">
+			
+			<div class="container">
+
+				<h1 class="pt-5 text-center">Nuevas fórmulas de ciberbullying</h1>	
+
+					<div class="jd-slider slidePueblo">
+						
+						<div class="slide-inner">
+							
+							<ul class="slide-area">
+
+								<li>
+								
+									<div class="grid-container pt-4 pb-1 pb-lg-3 px-0 px-lg-5">
+						
+										<div class="grid-item">
+											
+											<img src="img/tipo9.jpg" class="img-fluid" width="100%">
+
+										</div>
+
+										<div class="grid-item">
+											
+										    <p class="small p-3">Una de las últimas actuaciones en este ámbito que ha resultado sorprendente se está produciendo a través de los juegos
+												online. En las partidas multijugador se conocen casos en los que algún participante ha recibido comentarios denigrantes
+												por parte de los demás o, incluso, ha sido expulsado de las partidas.</p>
+
+										</div>
+
+										<div class="grid-item d-none d-lg-block">
+											
+											<img src="img/tipo10.jpg" class="img-fluid" width="100%">
+
+										</div>
+										
+									</div>
+
+								</li>
+
+								<li>
+								
+									<div class="grid-container pt-4 pb-1 pb-lg-3 px-0 px-lg-5">
+						
+										<div class="grid-item">
+											
+											<img src="img/tipo11.jpg" class="img-fluid" width="100%">
+
+										</div>
+
+										<div class="grid-item">
+											
+											<p class="small p-3">Lo más sorprendente es cuando, en algunos juegos, se producen ataques de unas personas hacia otras utilizando
+												el espacio online. Lo que empieza siendo una especie de broma sin gracia se convierte en la emulación constante
+												de agresiones físicas, lo que repercute de forma muy negativa en la víctima.</p>
+
+										</div>
+
+										<div class="grid-item d-none d-lg-block">
+											
+											<img src="img/tipo12.png" class="img-fluid" width="100%">
+
+										</div>
+										
+									</div>
+
+								</li>	
+
+								<li>
+								
+									<div class="grid-container pt-4 pb-1 pb-lg-3 px-0 px-lg-5">
+						
+										<div class="grid-item">
+											
+											<img src="img/tipo13.jpg" class="img-fluid" width="100%">
+
+										</div>
+
+										<div class="grid-item">
+											
+											<p class="small p-3">¿Cómo prevenir el ciberacoso? Teniendo en cuenta cuidadosamente qué imágenes, vídeos o información personal se publica o comparte con otras
+												personas es fundamental. Incluso en una red cerrada, donde solo los usuarios a los que hemos invitado tienen acceso, se
+												está compartiendo la información.</p>
+
+										</div>
+
+										<div class="grid-item d-none d-lg-block">
+											
+											<img src="img/tipo14.webp" class="img-fluid" width="100%">
+
+										</div>
+										
+									</div>
+
+								</li>			
+
+							</ul>
+
+						</div>
+
+						<a class="d-none d-md-block prev" href="#">
+							<i class="fas fa-angle-left fa-2x" style="color:#3E92BD"></i>
+						</a>
+
+						<a class="d-none d-md-block next" href="#">
+							<i class="fas fa-angle-right fa-2x" style="color:#3E92BD"></i>
+						</a>
+
+						<div class="controller">
+							<div class="indicate-area"></div>
+						</div>
+					</div>	
+				</div>
+
+		
+		
+</section>
+<script id="embedai" src="https://embedai.thesamur.ai/embedai.js" data-id="ciberboot-lcvh0whk"></script>
+<script src="js/script.js"></script>
+
+  
+</body>
+</html>
+
+<style>
+ 
+ body {
+  background-image: url('/proyecto SIAD/riesgos/img/1.webp');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.cabeceraHabitacion{
+	background-image: url('/proyecto SIAD/riesgos/img/1.webp');	
+}
+.container{
+	background-image: url('/proyecto SIAD/riesgos/img/1.webp');	
+
+}
+.infoHabitacion{
+	background-image: url('/proyecto SIAD/riesgos/img/1.webp');	
+}
+.recorridoPueblo{
+	background-image: url('/proyecto SIAD/riesgos/img/1.webp');	
+}
+.container-fluid{
+	background-image: url('/proyecto SIAD/riesgos/img/1.webp');	
+
+}
+
+
+
+</style>

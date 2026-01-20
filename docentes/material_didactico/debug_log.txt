@@ -1,0 +1,39 @@
+Array
+(
+    [$_POST] => Array
+        (
+            [idAsignacion] => 81
+            [descripcion] => Estudiar
+            [codigo] => 8
+            [subir] => Subir Material
+            [idDocente] => 51
+        )
+
+    [$_FILES] => Array
+        (
+            [archivo] => Array
+                (
+                    [name] => Comprobante de pago proyecto grado.pdf
+                    [full_path] => Comprobante de pago proyecto grado.pdf
+                    [type] => application/pdf
+                    [tmp_name] => C:\xampp\tmp\phpEF1E.tmp
+                    [error] => 0
+                    [size] => 121883
+                )
+
+        )
+
+    [$_SESSION] => Array
+        (
+            [NombreUsuario] => ricardo.gutierrez@colegio.edu.co
+            [NivelUsuario] => 2
+            [Codigo] => 51
+        )
+
+)
+
+Array
+(
+    [Error] => ID de asignación inválido.
+)
+
